@@ -1,0 +1,37 @@
+/* Write your code here. */
+.nav-bar {
+  background-color: #6a59ff;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 50px;
+}
+
+.logo-text {
+  margin-left: 10px;
+  font-size: 24px;
+}
+
+.score-container {
+  display: flex;
+  align-items: center;
+}
+
+.score, .top-score {
+  margin-right: 20px;
+}

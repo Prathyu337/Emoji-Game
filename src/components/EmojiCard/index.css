@@ -1,0 +1,16 @@
+/* Write your code here. */
+.emoji-card {
+  list-style: none;
+  margin: 10px;
+}
+
+.emoji-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.emoji-img {
+  width: 70px;
+}
+
